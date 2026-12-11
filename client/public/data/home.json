@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-10T16:02:58.612Z",
+  "generatedAt": "2026-12-11T17:14:52.998Z",
   "trending": [
     {
       "id": 1003596,
@@ -7,11 +7,11 @@
       "original_title": "Avengers: Doomsday",
       "overview": "Beloved heroes from three distinct universes are set on a deadly collision course and face an existential threat unlike anything they've ever encountered.",
       "poster_path": "/jzPwsojjFStf5lR5Nm07w2hH56G.jpg",
-      "backdrop_path": "/tXNt66khUBZcusc22INKCeGRr4l.jpg",
+      "backdrop_path": "/vEfc6KRianTgAw66NXxNtHX0zap.jpg",
       "release_date": "2026-12-15",
-      "vote_average": 0,
-      "vote_count": 0,
-      "popularity": 337.9797,
+      "vote_average": 7.6,
+      "vote_count": 18,
+      "popularity": 359.5619,
       "original_language": "en",
       "genre_ids": [
         878,
@@ -25,16 +25,35 @@
       ]
     },
     {
+      "id": 1515392,
+      "title": "Bad Day",
+      "original_title": "Bad Day",
+      "overview": "On one of the worst and wildest days of her life, single mom Joy fights to keep one little promise to her daughter.",
+      "poster_path": "/3fyvYNmYKlMBscYnmlMJ5BaXyAQ.jpg",
+      "backdrop_path": "/y88McjeVUJkAMOX2LuWPyFtyhQg.jpg",
+      "release_date": "2026-12-11",
+      "vote_average": 6.5,
+      "vote_count": 11,
+      "popularity": 8.4007,
+      "original_language": "en",
+      "genre_ids": [
+        35
+      ],
+      "genres": [
+        "Comedy"
+      ]
+    },
+    {
       "id": 1170608,
       "title": "Dune: Part Three",
       "original_title": "Dune: Part Three",
       "overview": "Nearly two decades after he seized control of the Imperium, Paul Atreides is now a ruthless Emperor, and must face the consequences of his reign as old allies return, terrifying new threats emerge, and betrayal lurks in every shadow. Haunted by visions of Imperial collapse and the reappearance of his long-lost love, Paul is drawn into a sweeping conspiracy, with Chani at the heart of its unfolding mystery. As enemies close in, Paul must confront the true cost of power and the fate of those he loves the most.",
-      "poster_path": "/f1VpJjOuOhN6pHLL3axX58zFSFB.jpg",
+      "poster_path": "/4JUv2TCQ8nOE5joqLvmBc4KTv9.jpg",
       "backdrop_path": "/Ab0xvjvnZIbqKUItfX08jf1qH17.jpg",
       "release_date": "2026-12-15",
-      "vote_average": 4.5,
-      "vote_count": 10,
-      "popularity": 116.9149,
+      "vote_average": 5.3,
+      "vote_count": 23,
+      "popularity": 143.5688,
       "original_language": "en",
       "genre_ids": [
         878,
@@ -51,11 +70,11 @@
       "original_title": "Clayface",
       "overview": "Matt Hagen's meteoric rise from Gotham street kid to Hollywood leading man is tragically cut short when a local crime boss's actions leave him horribly disfigured. Abandoned by his team and with nothing left, Matt seeks out a cutting edge treatment that miraculously returns him to his former self… but also unexpectedly affects his grip on reality, spiraling him down a destructive path of all-consuming revenge.",
       "poster_path": "/9l1NuFjel2j89hiuiJbsxfblqjy.jpg",
-      "backdrop_path": "/uL4cIrNi2uaUnWIOQQ28EVnkETG.jpg",
+      "backdrop_path": "/egKlexikp6Gty2xgd7TacPnS3oF.jpg",
       "release_date": "2026-10-19",
       "vote_average": 7.7,
-      "vote_count": 891,
-      "popularity": 237.1025,
+      "vote_count": 921,
+      "popularity": 233.1029,
       "original_language": "en",
       "genre_ids": [
         27,
@@ -69,51 +88,28 @@
       ]
     },
     {
-      "id": 791523,
-      "title": "Wildwood",
-      "original_title": "Wildwood",
-      "overview": "Prue and her classmate Curtis are drawn into a magical forest filled with enchanted creatures, loyal allies, and formidable adversaries as they embark on a desperate quest to rescue Prue's abducted baby brother from a murder of crows led by a mysterious woman named Alexandra.",
-      "poster_path": "/snFM00mpNAfUzUtkdEW0uDEvXA0.jpg",
-      "backdrop_path": "/sl5NJ1vtyhP9Vr88bB4blULsJYp.jpg",
-      "release_date": "2026-10-22",
-      "vote_average": 8.327,
-      "vote_count": 388,
-      "popularity": 106.7207,
-      "original_language": "en",
+      "id": 1623160,
+      "title": "Proxies",
+      "original_title": "En nombre de otro",
+      "overview": "A man walks into a police station with a confession, but soon reveals a larger scheme that sets off a twisted game connected to an impossible murder.",
+      "poster_path": "/fRgomFlxYExJnCfjBmsXNoQyf6q.jpg",
+      "backdrop_path": "/o8lwVSOsDpSrnxPi3C10lx1bPj3.jpg",
+      "release_date": "2026-12-11",
+      "vote_average": 0,
+      "vote_count": 0,
+      "popularity": 2.8539,
+      "original_language": "es",
       "genre_ids": [
-        16,
-        12,
-        14
+        53,
+        80,
+        18,
+        9648
       ],
       "genres": [
-        "Animation",
-        "Adventure",
-        "Fantasy"
-      ]
-    },
-    {
-      "id": 1137888,
-      "title": "The Man with the Bag",
-      "original_title": "The Man with the Bag",
-      "overview": "When Santa's iconic red bag is stolen by a rogue elf with a grudge, Christmas is suddenly at risk. With his biggest night of the year fast-approaching, Santa recruits a thief from his 'Naughty List' who quickly assembles a crew of criminally skilled misfits - with a little help from elves and reindeer - to pull off the most unexpected heist of their lives.",
-      "poster_path": "/s5nq2q5tB9N0nUYsZE9LR1BuQw6.jpg",
-      "backdrop_path": "/7SGz2lSS2JC2vIsoyfjX9ubYntD.jpg",
-      "release_date": "2026-12-02",
-      "vote_average": 6.483,
-      "vote_count": 293,
-      "popularity": 163.6186,
-      "original_language": "en",
-      "genre_ids": [
-        10751,
-        35,
-        28,
-        14
-      ],
-      "genres": [
-        "Family",
-        "Comedy",
-        "Action",
-        "Fantasy"
+        "Thriller",
+        "Crime",
+        "Drama",
+        "Mystery"
       ]
     },
     {
@@ -125,8 +121,8 @@
       "backdrop_path": "/u8pxIGImNTfTFscsBuAxru7HMSF.jpg",
       "release_date": "2026-11-10",
       "vote_average": 6.4,
-      "vote_count": 131,
-      "popularity": 122.9274,
+      "vote_count": 149,
+      "popularity": 122.206,
       "original_language": "en",
       "genre_ids": [
         28,
@@ -140,16 +136,39 @@
       ]
     },
     {
+      "id": 791523,
+      "title": "Wildwood",
+      "original_title": "Wildwood",
+      "overview": "Prue and her classmate Curtis are drawn into a magical forest filled with enchanted creatures, loyal allies, and formidable adversaries as they embark on a desperate quest to rescue Prue's abducted baby brother from a murder of crows led by a mysterious woman named Alexandra.",
+      "poster_path": "/snFM00mpNAfUzUtkdEW0uDEvXA0.jpg",
+      "backdrop_path": "/sl5NJ1vtyhP9Vr88bB4blULsJYp.jpg",
+      "release_date": "2026-10-22",
+      "vote_average": 8.294,
+      "vote_count": 396,
+      "popularity": 110.4836,
+      "original_language": "en",
+      "genre_ids": [
+        16,
+        12,
+        14
+      ],
+      "genres": [
+        "Animation",
+        "Adventure",
+        "Fantasy"
+      ]
+    },
+    {
       "id": 1368337,
       "title": "The Odyssey",
       "original_title": "The Odyssey",
       "overview": "Odysseus, the legendary King of Ithaca, embarks on a long and perilous journey home following the Trojan War. Throughout his voyage, he is forced to confront the whims of gods, mythological monsters, and trials that stretch both his cunning and his humanity to the breaking point.",
       "poster_path": "/5rhTDKUhPYvpdQIijFIs5VoWsON.jpg",
-      "backdrop_path": "/n3D2Lmwomtbc4SZFO8hLtLL0b5q.jpg",
+      "backdrop_path": "/CB00q3rBf09v8OC0FVNPlBtwmN.jpg",
       "release_date": "2026-07-15",
-      "vote_average": 8.047,
-      "vote_count": 5943,
-      "popularity": 254.5798,
+      "vote_average": 8.044,
+      "vote_count": 5967,
+      "popularity": 250.5652,
       "original_language": "en",
       "genre_ids": [
         12,
@@ -168,11 +187,11 @@
       "original_title": "Spider-Man: Brand New Day",
       "overview": "Fighting crime full-time as Spider-Man in a world that doesn't remember him—and the pressure of seeing his old friends move on without him—sparks a change in Peter Parker he may not have the power to control. But that transformation might also be the only thing that can stop a shocking new threat to the city and those he loves - a powerful villain no one can even see.",
       "poster_path": "/bjiS5ipwxb9JFy3XRRN4OAilSeX.jpg",
-      "backdrop_path": "/r08LxMJCbf1SiJIWeyH9aJmdqwC.jpg",
+      "backdrop_path": "/subj7knTn4DeS6KS7qI66EQKe9i.jpg",
       "release_date": "2026-07-29",
-      "vote_average": 8.432,
-      "vote_count": 7489,
-      "popularity": 217.2887,
+      "vote_average": 8.429,
+      "vote_count": 7510,
+      "popularity": 209.0899,
       "original_language": "en",
       "genre_ids": [
         878,
@@ -186,16 +205,62 @@
       ]
     },
     {
+      "id": 1625106,
+      "title": "Permafrost",
+      "original_title": "Permafrost",
+      "overview": "When a deadly virus falls into the wrong hands, two hopelessly mismatched cops must partner up to stop an attack during Stockholm's Nobel Prize ceremony.",
+      "poster_path": "/c71BpBKqHB8eu3aUG2R48SSGYQq.jpg",
+      "backdrop_path": "/bVH15dCOu7C0Z6nOWWyUVBIkB6e.jpg",
+      "release_date": "2026-12-10",
+      "vote_average": 8.1,
+      "vote_count": 8,
+      "popularity": 24.3182,
+      "original_language": "sv",
+      "genre_ids": [
+        35,
+        28
+      ],
+      "genres": [
+        "Comedy",
+        "Action"
+      ]
+    },
+    {
+      "id": 1137888,
+      "title": "The Man with the Bag",
+      "original_title": "The Man with the Bag",
+      "overview": "When Santa's iconic red bag is stolen by a rogue elf with a grudge, Christmas is suddenly at risk. With his biggest night of the year fast-approaching, Santa recruits a thief from his 'Naughty List' who quickly assembles a crew of criminally skilled misfits - with a little help from elves and reindeer - to pull off the most unexpected heist of their lives.",
+      "poster_path": "/s5nq2q5tB9N0nUYsZE9LR1BuQw6.jpg",
+      "backdrop_path": "/7SGz2lSS2JC2vIsoyfjX9ubYntD.jpg",
+      "release_date": "2026-12-02",
+      "vote_average": 6.5,
+      "vote_count": 308,
+      "popularity": 138.9458,
+      "original_language": "en",
+      "genre_ids": [
+        10751,
+        35,
+        28,
+        14
+      ],
+      "genres": [
+        "Family",
+        "Comedy",
+        "Action",
+        "Fantasy"
+      ]
+    },
+    {
       "id": 1379537,
       "title": "The Gallerist",
       "original_title": "The Gallerist",
       "overview": "Desperate to save her career, an opportunistic gallerist passes off a corpse as art at Art Basel Miami, drawing the attention of influencers and police.",
       "poster_path": "/i6UlG5u8BTsbsSnjFvcoqy68gDH.jpg",
-      "backdrop_path": "/rUxGujreICpOSF00TxqVbTNoSEA.jpg",
+      "backdrop_path": "/wGhCtIvzi9GSV6v2WymX7GQfxuT.jpg",
       "release_date": "2026-12-04",
-      "vote_average": 6.103,
-      "vote_count": 87,
-      "popularity": 84.0762,
+      "vote_average": 6.204,
+      "vote_count": 93,
+      "popularity": 74.552,
       "original_language": "en",
       "genre_ids": [
         35,
@@ -204,6 +269,25 @@
       "genres": [
         "Comedy",
         "Drama"
+      ]
+    },
+    {
+      "id": 1765072,
+      "title": "You Can See Everything",
+      "original_title": "You Can See Everything",
+      "overview": "Thirty-four days before she's sent to prison, notorious Silicon Valley founder Elizabeth Holmes invites a skeptical film crew to document her every move. What begins as an intimate portrait of an enigmatic felon becomes a mind-bending three-year journey into the abyss.",
+      "poster_path": "/mVh3qkw2NUFxWWyF0G1hg2Wh0K5.jpg",
+      "backdrop_path": "/fnIcdPVaO4JAzfLhv8OVEqFK6a7.jpg",
+      "release_date": "2026-10-16",
+      "vote_average": 8.3,
+      "vote_count": 489,
+      "popularity": 87.5855,
+      "original_language": "en",
+      "genre_ids": [
+        99
+      ],
+      "genres": [
+        "Documentary"
       ]
     },
     {
@@ -214,9 +298,9 @@
       "poster_path": "/xqovj2p6HRsgHxN81qYAYF4StgM.jpg",
       "backdrop_path": "/wxggaclXGNdO0U8u8zd8Vn0A5lV.jpg",
       "release_date": "2026-10-21",
-      "vote_average": 6.008,
-      "vote_count": 64,
-      "popularity": 62.2627,
+      "vote_average": 5.949,
+      "vote_count": 68,
+      "popularity": 62.8685,
       "original_language": "en",
       "genre_ids": [
         878,
@@ -228,136 +312,6 @@
       ]
     },
     {
-      "id": 1765072,
-      "title": "You Can See Everything",
-      "original_title": "You Can See Everything",
-      "overview": "Thirty-four days before she's sent to prison, notorious Silicon Valley founder Elizabeth Holmes invites a skeptical film crew to document her every move. What begins as an intimate portrait of an enigmatic felon becomes a mind-bending three-year journey into the abyss.",
-      "poster_path": "/1CfIdJEAm3m1bgZ0jgjmZRxiCi5.jpg",
-      "backdrop_path": "/fnIcdPVaO4JAzfLhv8OVEqFK6a7.jpg",
-      "release_date": "2026-10-16",
-      "vote_average": 8.324,
-      "vote_count": 477,
-      "popularity": 91.0473,
-      "original_language": "en",
-      "genre_ids": [
-        99
-      ],
-      "genres": [
-        "Documentary"
-      ]
-    },
-    {
-      "id": 1401586,
-      "title": "Sonic the Hedgehog 4",
-      "original_title": "Sonic the Hedgehog 4",
-      "overview": "Just when life in Green Hills seems back to normal, a mysterious hammer-wielding hedgehog named Amy arrives to deliver a warning; Sonic's arch nemesis Dr. Robotnik is alive and planning to rewrite history in order to rule the world. Now it's up to Sonic and his friends, along with Shadow, to embark on a high-speed thrill ride through time to stop Robotnik and his seemingly unstoppable new creation.",
-      "poster_path": "/fszzCq8FHAw0Z5aTu9EuRtcpDuP.jpg",
-      "backdrop_path": "/2My6vTecuabZhyIQh9VFBvpz97x.jpg",
-      "release_date": "2027-03-11",
-      "vote_average": 0,
-      "vote_count": 0,
-      "popularity": 49.4338,
-      "original_language": "en",
-      "genre_ids": [
-        35,
-        28,
-        10751,
-        878
-      ],
-      "genres": [
-        "Comedy",
-        "Action",
-        "Family",
-        "Science Fiction"
-      ]
-    },
-    {
-      "id": 1255833,
-      "title": "Whalefall",
-      "original_title": "Whalefall",
-      "overview": "Following the death of his father, Jay Gardiner goes diving off the central Coast of California in search of his remains, but is swallowed by a massive sperm whale. While trapped inside its belly with only one hour of oxygen left, Jay comes to realize that the hard-earned lessons his father imparted may be the key to his escape.",
-      "poster_path": "/vjTYUTgh9nO88i6HZ4YPRhiFL05.jpg",
-      "backdrop_path": "/uCA9Uz9Iq7PxCc21S5cRrjyEn2x.jpg",
-      "release_date": "2026-10-14",
-      "vote_average": 7.199,
-      "vote_count": 445,
-      "popularity": 101.9636,
-      "original_language": "en",
-      "genre_ids": [
-        53
-      ],
-      "genres": [
-        "Thriller"
-      ]
-    },
-    {
-      "id": 1381071,
-      "title": "Godzilla Minus Zero",
-      "original_title": "ゴジラ-0.0",
-      "overview": "War reduced Japan to zero, and Godzilla plunged it into minus. Two years have passed since then, and the country has faced agonizing struggles to achieve recovery and finally reclaim its daily life. Just as humanity managed to cling to a hard-won peace, a new threat strikes, crushing hope in an instant. There is no third time. Everything ends here.",
-      "poster_path": "/hSmIJluOJmTWvJs4d7kHRxjc8s8.jpg",
-      "backdrop_path": "/oqrYIDH4tvfEzPe1yqT4jzmAWHQ.jpg",
-      "release_date": "2026-11-03",
-      "vote_average": 7.629,
-      "vote_count": 353,
-      "popularity": 51.1164,
-      "original_language": "ja",
-      "genre_ids": [
-        878,
-        27,
-        28
-      ],
-      "genres": [
-        "Science Fiction",
-        "Horror",
-        "Action"
-      ]
-    },
-    {
-      "id": 1078446,
-      "title": "Violent Night 2",
-      "original_title": "Violent Night 2",
-      "overview": "When Santa forgets the true meaning of Christmas, he finds himself in the heart of a lively mall community in desperate need of his help. Sapped of his magic, he’ll need another way to take on the goons threatening the mall, and time is running out. Santa has to rediscover his faith in goodness and call in some last-minute reinforcements from the one person no baddie wants to tangle with: Mrs. Claus.",
-      "poster_path": "/7HPvgItDw9NgW3iy4tFRRuGNbuN.jpg",
-      "backdrop_path": "/1YOXsFT9UUZxs1R5j6RGjueI3G6.jpg",
-      "release_date": "2026-12-02",
-      "vote_average": 6.6,
-      "vote_count": 62,
-      "popularity": 48.5717,
-      "original_language": "en",
-      "genre_ids": [
-        28,
-        35
-      ],
-      "genres": [
-        "Action",
-        "Comedy"
-      ]
-    },
-    {
-      "id": 1300968,
-      "title": "The Hunger Games: Sunrise on the Reaping",
-      "original_title": "The Hunger Games: Sunrise on the Reaping",
-      "overview": "Return to the world of Panem 24 years before Katniss Everdeen volunteers in her sister's place, commencing on the morning of the reaping of the 50th Hunger Games, also known as the Second Quarter Quell.",
-      "poster_path": "/5ffVOGY3x3Sn3jovzvycJeizpks.jpg",
-      "backdrop_path": "/aqFZcr2dxSZ2UwWSo1WC6C0rwDf.jpg",
-      "release_date": "2026-11-18",
-      "vote_average": 7.6,
-      "vote_count": 656,
-      "popularity": 191.4983,
-      "original_language": "en",
-      "genre_ids": [
-        878,
-        28,
-        12
-      ],
-      "genres": [
-        "Science Fiction",
-        "Action",
-        "Adventure"
-      ]
-    },
-    {
       "id": 1402181,
       "title": "Scene",
       "original_title": "சீன்",
@@ -365,9 +319,9 @@
       "poster_path": "/kfc4w3OX8QsFm8f9MPUdmGheNl3.jpg",
       "backdrop_path": "/uCWVDfnITA1vemQ3WlPAafg4F5n.jpg",
       "release_date": "2026-11-05",
-      "vote_average": 7.744,
-      "vote_count": 39,
-      "popularity": 168.1956,
+      "vote_average": 7.61,
+      "vote_count": 41,
+      "popularity": 162.8662,
       "original_language": "ta",
       "genre_ids": [
         35,
@@ -383,70 +337,116 @@
       ]
     },
     {
-      "id": 1248832,
-      "title": "Digger",
-      "original_title": "Digger",
-      "overview": "The most powerful man in the world embarks on a frantic mission to prove he is humanity's savior before the disaster he's unleashed destroys everything.",
-      "poster_path": "/1ATXKrIPJyKNwnJ6lcG088Sa6zi.jpg",
-      "backdrop_path": "/rrII8v7ExyX9KzyHopW6B9mfrOD.jpg",
-      "release_date": "2026-09-28",
-      "vote_average": 7.5,
-      "vote_count": 555,
-      "popularity": 27.1122,
+      "id": 1300968,
+      "title": "The Hunger Games: Sunrise on the Reaping",
+      "original_title": "The Hunger Games: Sunrise on the Reaping",
+      "overview": "Return to the world of Panem 24 years before Katniss Everdeen volunteers in her sister's place, commencing on the morning of the reaping of the 50th Hunger Games, also known as the Second Quarter Quell.",
+      "poster_path": "/5ffVOGY3x3Sn3jovzvycJeizpks.jpg",
+      "backdrop_path": "/aqFZcr2dxSZ2UwWSo1WC6C0rwDf.jpg",
+      "release_date": "2026-11-18",
+      "vote_average": 7.628,
+      "vote_count": 669,
+      "popularity": 181.2225,
+      "original_language": "en",
+      "genre_ids": [
+        878,
+        28,
+        12
+      ],
+      "genres": [
+        "Science Fiction",
+        "Action",
+        "Adventure"
+      ]
+    },
+    {
+      "id": 1401586,
+      "title": "Sonic the Hedgehog 4",
+      "original_title": "Sonic the Hedgehog 4",
+      "overview": "Just when life in Green Hills seems back to normal, a mysterious hammer-wielding hedgehog named Amy arrives to deliver a warning; Sonic's arch nemesis Dr. Robotnik is alive and planning to rewrite history in order to rule the world. Now it's up to Sonic and his friends, along with Shadow, to embark on a high-speed thrill ride through time to stop Robotnik and his seemingly unstoppable new creation.",
+      "poster_path": "/fszzCq8FHAw0Z5aTu9EuRtcpDuP.jpg",
+      "backdrop_path": "/2My6vTecuabZhyIQh9VFBvpz97x.jpg",
+      "release_date": "2027-03-11",
+      "vote_average": 0,
+      "vote_count": 0,
+      "popularity": 55.938,
       "original_language": "en",
       "genre_ids": [
         35,
-        18,
+        28,
+        10751,
         878
       ],
       "genres": [
         "Comedy",
-        "Drama",
+        "Action",
+        "Family",
         "Science Fiction"
       ]
     },
     {
-      "id": 1588626,
-      "title": "In a Holidaze",
-      "original_title": "In a Holidaze",
-      "overview": "Caught in a Christmas time loop, Mae must keep reliving her family vacation and confess to her lifelong crush to find the future she truly wants.",
-      "poster_path": "/xJDXz51NMvxZMnLuw8Li6Z1Obhz.jpg",
-      "backdrop_path": "/bhypmjA9rx1diuvMPDpeISpYOZJ.jpg",
-      "release_date": "2026-12-02",
-      "vote_average": 6.297,
-      "vote_count": 96,
-      "popularity": 45.7489,
-      "original_language": "en",
+      "id": 1058424,
+      "title": "Hope",
+      "original_title": "호프",
+      "overview": "In the remote South Korean village of Hope Harbor, police chief Bum-seok and officer Sung-ae are called to investigate a mysterious creature wreaking havoc on the community. But all is not as it seems, and perceptions can be misleading. What begins as ignorance plants the seed of disaster, escalating through human conflict into a tragedy of cosmic proportions.",
+      "poster_path": "/6VY1ZKgpsc8CfGsQcCGiYEgHdH0.jpg",
+      "backdrop_path": "/qqHFLg90IUSoTmSMpKOOW5RyqN3.jpg",
+      "release_date": "2026-07-15",
+      "vote_average": 7.044,
+      "vote_count": 982,
+      "popularity": 64.9734,
+      "original_language": "ko",
       "genre_ids": [
-        10749,
-        35,
-        14
+        878,
+        9648,
+        28
       ],
       "genres": [
-        "Romance",
-        "Comedy",
-        "Fantasy"
+        "Science Fiction",
+        "Mystery",
+        "Action"
       ]
     },
     {
-      "id": 1153576,
-      "title": "Street Fighter",
-      "original_title": "Street Fighter",
-      "overview": "In 1993, estranged Street Fighters Ryu and Ken Masters are thrown back into combat when the mysterious Chun-Li recruits them for the next World Warrior Tournament: a brutal clash of fists, fate, and fury. But behind this battle royale lies a deadly conspiracy that forces them to face off against each other and the demons of their past. And if they don't, it's GAME OVER!",
-      "poster_path": "/dJPT2Uf12X6aFg8i5N67NTpIZ9t.jpg",
-      "backdrop_path": "/4ZQoQ5OeTHI2gsKMwRhb6UStG6y.jpg",
-      "release_date": "2026-10-13",
-      "vote_average": 6.461,
-      "vote_count": 623,
-      "popularity": 104.7562,
+      "id": 1078446,
+      "title": "Violent Night 2",
+      "original_title": "Violent Night 2",
+      "overview": "When Santa forgets the true meaning of Christmas, he finds himself in the heart of a lively mall community in desperate need of his help. Sapped of his magic, he’ll need another way to take on the goons threatening the mall, and time is running out. Santa has to rediscover his faith in goodness and call in some last-minute reinforcements from the one person no baddie wants to tangle with: Mrs. Claus.",
+      "poster_path": "/7HPvgItDw9NgW3iy4tFRRuGNbuN.jpg",
+      "backdrop_path": "/1YOXsFT9UUZxs1R5j6RGjueI3G6.jpg",
+      "release_date": "2026-12-02",
+      "vote_average": 6.7,
+      "vote_count": 65,
+      "popularity": 45.6277,
       "original_language": "en",
       "genre_ids": [
         28,
-        14
+        35
       ],
       "genres": [
         "Action",
-        "Fantasy"
+        "Comedy"
+      ]
+    },
+    {
+      "id": 1339713,
+      "title": "Obsession",
+      "original_title": "Obsession",
+      "overview": "After breaking the mysterious \"One Wish Willow\" to win his crush's heart, a hopeless romantic finds himself getting exactly what he asked for but soon discovers that some desires come at a dark, sinister price.",
+      "poster_path": "/bRwnj8WEKBCvmfeUNOukJPwB43K.jpg",
+      "backdrop_path": "/5lTZyuBTNOfawsfPT8Q0cIg6qAF.jpg",
+      "release_date": "2026-05-13",
+      "vote_average": 8.1,
+      "vote_count": 6961,
+      "popularity": 62.5015,
+      "original_language": "en",
+      "genre_ids": [
+        27,
+        53
+      ],
+      "genres": [
+        "Horror",
+        "Thriller"
       ]
     }
   ],
@@ -457,11 +457,11 @@
       "original_title": "Avengers: Doomsday",
       "overview": "Beloved heroes from three distinct universes are set on a deadly collision course and face an existential threat unlike anything they've ever encountered.",
       "poster_path": "/jzPwsojjFStf5lR5Nm07w2hH56G.jpg",
-      "backdrop_path": "/rObL4of4eFA8yWaN9pRFo9aOVNi.jpg",
-      "release_date": "2026-12-16",
-      "vote_average": 0,
-      "vote_count": 0,
-      "popularity": 337.9797,
+      "backdrop_path": "/vEfc6KRianTgAw66NXxNtHX0zap.jpg",
+      "release_date": "2026-12-15",
+      "vote_average": 7.6,
+      "vote_count": 18,
+      "popularity": 359.5619,
       "original_language": "en",
       "genre_ids": [
         878,
@@ -480,11 +480,11 @@
       "original_title": "Spider-Man: Brand New Day",
       "overview": "Fighting crime full-time as Spider-Man in a world that doesn't remember him—and the pressure of seeing his old friends move on without him—sparks a change in Peter Parker he may not have the power to control. But that transformation might also be the only thing that can stop a shocking new threat to the city and those he loves - a powerful villain no one can even see.",
       "poster_path": "/bjiS5ipwxb9JFy3XRRN4OAilSeX.jpg",
-      "backdrop_path": "/r08LxMJCbf1SiJIWeyH9aJmdqwC.jpg",
+      "backdrop_path": "/subj7knTn4DeS6KS7qI66EQKe9i.jpg",
       "release_date": "2026-07-29",
-      "vote_average": 8.4,
-      "vote_count": 7486,
-      "popularity": 217.2887,
+      "vote_average": 8.43,
+      "vote_count": 7505,
+      "popularity": 209.0899,
       "original_language": "en",
       "genre_ids": [
         878,
@@ -502,12 +502,12 @@
       "title": "Dune: Part Three",
       "original_title": "Dune: Part Three",
       "overview": "Nearly two decades after he seized control of the Imperium, Paul Atreides is now a ruthless Emperor, and must face the consequences of his reign as old allies return, terrifying new threats emerge, and betrayal lurks in every shadow. Haunted by visions of Imperial collapse and the reappearance of his long-lost love, Paul is drawn into a sweeping conspiracy, with Chani at the heart of its unfolding mystery. As enemies close in, Paul must confront the true cost of power and the fate of those he loves the most.",
-      "poster_path": "/f1VpJjOuOhN6pHLL3axX58zFSFB.jpg",
+      "poster_path": "/4JUv2TCQ8nOE5joqLvmBc4KTv9.jpg",
       "backdrop_path": "/Ab0xvjvnZIbqKUItfX08jf1qH17.jpg",
       "release_date": "2026-12-15",
-      "vote_average": 4.7,
-      "vote_count": 6,
-      "popularity": 116.9149,
+      "vote_average": 5.455,
+      "vote_count": 22,
+      "popularity": 143.5688,
       "original_language": "en",
       "genre_ids": [
         878,
@@ -526,9 +526,9 @@
       "poster_path": "/snFM00mpNAfUzUtkdEW0uDEvXA0.jpg",
       "backdrop_path": "/sl5NJ1vtyhP9Vr88bB4blULsJYp.jpg",
       "release_date": "2026-10-22",
-      "vote_average": 8.332,
-      "vote_count": 386,
-      "popularity": 106.7207,
+      "vote_average": 8.297,
+      "vote_count": 395,
+      "popularity": 110.4836,
       "original_language": "en",
       "genre_ids": [
         16,
@@ -546,12 +546,12 @@
       "title": "You Can See Everything",
       "original_title": "You Can See Everything",
       "overview": "Thirty-four days before she's sent to prison, notorious Silicon Valley founder Elizabeth Holmes invites a skeptical film crew to document her every move. What begins as an intimate portrait of an enigmatic felon becomes a mind-bending three-year journey into the abyss.",
-      "poster_path": "/1CfIdJEAm3m1bgZ0jgjmZRxiCi5.jpg",
+      "poster_path": "/mVh3qkw2NUFxWWyF0G1hg2Wh0K5.jpg",
       "backdrop_path": "/fnIcdPVaO4JAzfLhv8OVEqFK6a7.jpg",
       "release_date": "2026-10-16",
-      "vote_average": 8.321,
-      "vote_count": 475,
-      "popularity": 91.0473,
+      "vote_average": 8.3,
+      "vote_count": 489,
+      "popularity": 87.5855,
       "original_language": "en",
       "genre_ids": [
         99
@@ -568,9 +568,9 @@
       "poster_path": "/8Y4oJ5iUs3hgPcDB3SIEmsNYjZk.jpg",
       "backdrop_path": "/oG2xaOERbYKs9RtEtOBkkDqqChb.jpg",
       "release_date": "2026-11-04",
-      "vote_average": 8.539,
-      "vote_count": 51,
-      "popularity": 62.4391,
+      "vote_average": 8.51,
+      "vote_count": 52,
+      "popularity": 68.0957,
       "original_language": "en",
       "genre_ids": [
         28,
@@ -590,8 +590,8 @@
       "backdrop_path": "/mSDsSDwaP3E7dEfUPWy4J0djt4O.jpg",
       "release_date": "2001-07-20",
       "vote_average": 8.537,
-      "vote_count": 19372,
-      "popularity": 49.5008,
+      "vote_count": 19383,
+      "popularity": 48.7226,
       "original_language": "ja",
       "genre_ids": [
         16,
@@ -615,8 +615,8 @@
       "backdrop_path": "/bDsmYvrzto7xrEwqDpLC3SPhn9A.jpg",
       "release_date": "2026-09-25",
       "vote_average": 7.8,
-      "vote_count": 321,
-      "popularity": 44.9374,
+      "vote_count": 326,
+      "popularity": 42.7621,
       "original_language": "es",
       "genre_ids": [
         18,
@@ -635,9 +635,9 @@
       "poster_path": "/6FcBZOKvyrLCKGCyBG0ySCR4okt.jpg",
       "backdrop_path": "/9vVJCgiUJXbUSFOz1P4QOxHYnUU.jpg",
       "release_date": "2026-01-21",
-      "vote_average": 7.599,
-      "vote_count": 152,
-      "popularity": 38.3288,
+      "vote_average": 7.5,
+      "vote_count": 155,
+      "popularity": 36.834,
       "original_language": "en",
       "genre_ids": [
         10749,
@@ -659,35 +659,14 @@
       "backdrop_path": "/iPVAMaI0W4lr7Rl56m0H388eR5.jpg",
       "release_date": "2026-06-13",
       "vote_average": 7.3,
-      "vote_count": 222,
-      "popularity": 37.0067,
+      "vote_count": 227,
+      "popularity": 35.5741,
       "original_language": "ro",
       "genre_ids": [
         18
       ],
       "genres": [
         "Drama"
-      ]
-    },
-    {
-      "id": 1286656,
-      "title": "I Play Rocky",
-      "original_title": "I Play Rocky",
-      "overview": "The electrifying true story about an unknown actor with an unshakable belief that he wasn't just meant to write Rocky—he was meant to be Rocky Balboa. Told \"no\" at every turn, Sylvester Stallone bets everything on himself, holding the line on playing the lead against seemingly impossible odds.",
-      "poster_path": "/xE5tY3lppZUyG7WKKThsuYHuAHr.jpg",
-      "backdrop_path": "/1lnnjBCRLZzKRhQipK5zm61YkPe.jpg",
-      "release_date": "2026-11-06",
-      "vote_average": 8.269,
-      "vote_count": 130,
-      "popularity": 27.7339,
-      "original_language": "en",
-      "genre_ids": [
-        18,
-        36
-      ],
-      "genres": [
-        "Drama",
-        "History"
       ]
     },
     {
@@ -699,8 +678,8 @@
       "backdrop_path": "/nlPCdZlHtRNcF6C9hzUH4ebmV1w.jpg",
       "release_date": "2016-12-01",
       "vote_average": 7.89,
-      "vote_count": 18856,
-      "popularity": 27.901,
+      "vote_count": 18860,
+      "popularity": 25.7474,
       "original_language": "en",
       "genre_ids": [
         35,
@@ -714,6 +693,27 @@
       ]
     },
     {
+      "id": 1286656,
+      "title": "I Play Rocky",
+      "original_title": "I Play Rocky",
+      "overview": "The electrifying true story about an unknown actor with an unshakable belief that he wasn't just meant to write Rocky—he was meant to be Rocky Balboa. Told \"no\" at every turn, Sylvester Stallone bets everything on himself, holding the line on playing the lead against seemingly impossible odds.",
+      "poster_path": "/xE5tY3lppZUyG7WKKThsuYHuAHr.jpg",
+      "backdrop_path": "/1lnnjBCRLZzKRhQipK5zm61YkPe.jpg",
+      "release_date": "2026-11-06",
+      "vote_average": 8.269,
+      "vote_count": 134,
+      "popularity": 26.2645,
+      "original_language": "en",
+      "genre_ids": [
+        18,
+        36
+      ],
+      "genres": [
+        "Drama",
+        "History"
+      ]
+    },
+    {
       "id": 1117898,
       "title": "The Cat in the Hat",
       "original_title": "The Cat in the Hat",
@@ -722,8 +722,8 @@
       "backdrop_path": "/9QkFzfMS35nj21MMzqmLkfQq55a.jpg",
       "release_date": "2026-10-31",
       "vote_average": 7.3,
-      "vote_count": 45,
-      "popularity": 26.5634,
+      "vote_count": 47,
+      "popularity": 25.8397,
       "original_language": "en",
       "genre_ids": [
         16,
@@ -750,7 +750,7 @@
       "release_date": "2026-12-23",
       "vote_average": 0,
       "vote_count": 0,
-      "popularity": 25.9202,
+      "popularity": 26.518,
       "original_language": "en",
       "genre_ids": [
         12,
@@ -764,27 +764,6 @@
       ]
     },
     {
-      "id": 1452168,
-      "title": "Behemoth!",
-      "original_title": "Behemoth!",
-      "overview": "Gifted cellist Alex Serian returns home to Los Angeles after 20 years on the road. Music, which has been the constant, all-consuming river of his life, begins to carry Alex on an adventure that will change him forever.",
-      "poster_path": "/bcyGYWfcXr0GnXewaE5gkvYy1iQ.jpg",
-      "backdrop_path": "/b3YTMlknqSqJVV7I45kIQNVzErs.jpg",
-      "release_date": "2026-12-02",
-      "vote_average": 7.191,
-      "vote_count": 34,
-      "popularity": 25.9995,
-      "original_language": "en",
-      "genre_ids": [
-        10402,
-        18
-      ],
-      "genres": [
-        "Music",
-        "Drama"
-      ]
-    },
-    {
       "id": 1375441,
       "title": "Primetime",
       "original_title": "Primetime",
@@ -792,9 +771,9 @@
       "poster_path": "/lmrulvLbmaejTix1YaMxo1oGhH1.jpg",
       "backdrop_path": "/4E5RVsSUG1A4Adwbqupu5w6kofZ.jpg",
       "release_date": "2026-09-23",
-      "vote_average": 6.673,
-      "vote_count": 571,
-      "popularity": 24.2446,
+      "vote_average": 6.672,
+      "vote_count": 572,
+      "popularity": 23.6896,
       "original_language": "en",
       "genre_ids": [
         53,
@@ -808,16 +787,37 @@
       ]
     },
     {
+      "id": 1452168,
+      "title": "Behemoth!",
+      "original_title": "Behemoth!",
+      "overview": "Gifted cellist Alex Serian returns home to Los Angeles after 20 years on the road. Music, which has been the constant, all-consuming river of his life, begins to carry Alex on an adventure that will change him forever.",
+      "poster_path": "/bcyGYWfcXr0GnXewaE5gkvYy1iQ.jpg",
+      "backdrop_path": "/b3YTMlknqSqJVV7I45kIQNVzErs.jpg",
+      "release_date": "2026-12-02",
+      "vote_average": 7.2,
+      "vote_count": 35,
+      "popularity": 24.1521,
+      "original_language": "en",
+      "genre_ids": [
+        10402,
+        18
+      ],
+      "genres": [
+        "Music",
+        "Drama"
+      ]
+    },
+    {
       "id": 1294189,
       "title": "The Mongoose",
       "original_title": "The Mongoose",
       "overview": "A falsely accused war hero with nothing to lose leads police on an epic televised cross-country car chase, helped by members of his former Special Forces Army battalion and closely monitored by a fascinated public rooting for his safe getaway.",
       "poster_path": "/eSS5mvSG84UUuvtbHel5Yu3Wik4.jpg",
-      "backdrop_path": "/uAe2LEuZ2xg312FY7D8Ei4bl0aG.jpg",
+      "backdrop_path": "/bySCyjQXNPgsnLTlgJpSMnRazPD.jpg",
       "release_date": "2026-10-29",
-      "vote_average": 6.609,
-      "vote_count": 316,
-      "popularity": 22.408,
+      "vote_average": 6.606,
+      "vote_count": 321,
+      "popularity": 20.4765,
       "original_language": "en",
       "genre_ids": [
         28,
@@ -836,9 +836,9 @@
       "poster_path": "/enz3WLx5QU1FUyhXZld04QWIc6N.jpg",
       "backdrop_path": "/iGViga8sDCET1S6GfwOlAbuhSGQ.jpg",
       "release_date": "2026-05-21",
-      "vote_average": 8.157,
-      "vote_count": 1700,
-      "popularity": 20.3556,
+      "vote_average": 8.155,
+      "vote_count": 1702,
+      "popularity": 19.8407,
       "original_language": "ko",
       "genre_ids": [
         27,
@@ -852,27 +852,6 @@
       ]
     },
     {
-      "id": 1585239,
-      "title": "Club Kid",
-      "original_title": "Club Kid",
-      "overview": "A hard-partying New York City club promoter sees his whirlwind lifestyle upended by the arrival of the 10-year-old son he never knew he had.",
-      "poster_path": "/o1qMU0ZB5XDX8IXJFFu3AkhOqjh.jpg",
-      "backdrop_path": "/m5zcXuV4qR9fBgXjPndLIPOcasF.jpg",
-      "release_date": "2026-11-04",
-      "vote_average": 8,
-      "vote_count": 85,
-      "popularity": 19.7402,
-      "original_language": "en",
-      "genre_ids": [
-        35,
-        18
-      ],
-      "genres": [
-        "Comedy",
-        "Drama"
-      ]
-    },
-    {
       "id": 1377237,
       "title": "Runner",
       "original_title": "Runner",
@@ -880,9 +859,9 @@
       "poster_path": "/vJk2TW1QZAmBiD7oj9ZF9EPTYY1.jpg",
       "backdrop_path": "/npXZNWjOEYrqdMDPQ11SGBrXqAG.jpg",
       "release_date": "2026-09-07",
-      "vote_average": 8.082,
-      "vote_count": 932,
-      "popularity": 20.2755,
+      "vote_average": 8.076,
+      "vote_count": 936,
+      "popularity": 19.905,
       "original_language": "en",
       "genre_ids": [
         28,
@@ -893,6 +872,27 @@
         "Action",
         "Comedy",
         "Thriller"
+      ]
+    },
+    {
+      "id": 1585239,
+      "title": "Club Kid",
+      "original_title": "Club Kid",
+      "overview": "A hard-partying New York City club promoter sees his whirlwind lifestyle upended by the arrival of the 10-year-old son he never knew he had.",
+      "poster_path": "/o1qMU0ZB5XDX8IXJFFu3AkhOqjh.jpg",
+      "backdrop_path": "/m5zcXuV4qR9fBgXjPndLIPOcasF.jpg",
+      "release_date": "2026-11-04",
+      "vote_average": 7.886,
+      "vote_count": 92,
+      "popularity": 20.0896,
+      "original_language": "en",
+      "genre_ids": [
+        35,
+        18
+      ],
+      "genres": [
+        "Comedy",
+        "Drama"
       ]
     }
   ],
@@ -907,7 +907,7 @@
       "release_date": "2026-12-03",
       "vote_average": 7.9,
       "vote_count": 8,
-      "popularity": 386.8582,
+      "popularity": 366.336,
       "original_language": "tr",
       "genre_ids": [
         35
@@ -922,11 +922,11 @@
       "original_title": "Avengers: Doomsday",
       "overview": "Beloved heroes from three distinct universes are set on a deadly collision course and face an existential threat unlike anything they've ever encountered.",
       "poster_path": "/jzPwsojjFStf5lR5Nm07w2hH56G.jpg",
-      "backdrop_path": "/rObL4of4eFA8yWaN9pRFo9aOVNi.jpg",
-      "release_date": "2026-12-16",
-      "vote_average": 0,
-      "vote_count": 0,
-      "popularity": 337.9797,
+      "backdrop_path": "/tXNt66khUBZcusc22INKCeGRr4l.jpg",
+      "release_date": "2026-12-15",
+      "vote_average": 7.579,
+      "vote_count": 19,
+      "popularity": 359.5619,
       "original_language": "en",
       "genre_ids": [
         878,
@@ -945,11 +945,11 @@
       "original_title": "The Odyssey",
       "overview": "Odysseus, the legendary King of Ithaca, embarks on a long and perilous journey home following the Trojan War. Throughout his voyage, he is forced to confront the whims of gods, mythological monsters, and trials that stretch both his cunning and his humanity to the breaking point.",
       "poster_path": "/5rhTDKUhPYvpdQIijFIs5VoWsON.jpg",
-      "backdrop_path": "/n3D2Lmwomtbc4SZFO8hLtLL0b5q.jpg",
+      "backdrop_path": "/CB00q3rBf09v8OC0FVNPlBtwmN.jpg",
       "release_date": "2026-07-15",
-      "vote_average": 8.047,
-      "vote_count": 5939,
-      "popularity": 254.5798,
+      "vote_average": 8,
+      "vote_count": 5960,
+      "popularity": 250.5652,
       "original_language": "en",
       "genre_ids": [
         12,
@@ -970,9 +970,9 @@
       "poster_path": "/9l1NuFjel2j89hiuiJbsxfblqjy.jpg",
       "backdrop_path": "/f1TVhqJJdxMvUsUDuKHS0ekgYkk.jpg",
       "release_date": "2026-10-19",
-      "vote_average": 7.7,
-      "vote_count": 889,
-      "popularity": 237.1025,
+      "vote_average": 7.711,
+      "vote_count": 914,
+      "popularity": 233.1029,
       "original_language": "en",
       "genre_ids": [
         27,
@@ -993,9 +993,9 @@
       "poster_path": "/p7OeCkNKNjaTvQud5YV1jdIqiwK.jpg",
       "backdrop_path": "/vrc2qeRHFI4MHQ9AdiBjZtNLdxj.jpg",
       "release_date": "2025-11-20",
-      "vote_average": 6.6,
-      "vote_count": 9,
-      "popularity": 227.3595,
+      "vote_average": 7,
+      "vote_count": 10,
+      "popularity": 229.0893,
       "original_language": "hu",
       "genre_ids": [
         28,
@@ -1016,11 +1016,11 @@
       "original_title": "Spider-Man: Brand New Day",
       "overview": "Fighting crime full-time as Spider-Man in a world that doesn't remember him—and the pressure of seeing his old friends move on without him—sparks a change in Peter Parker he may not have the power to control. But that transformation might also be the only thing that can stop a shocking new threat to the city and those he loves - a powerful villain no one can even see.",
       "poster_path": "/bjiS5ipwxb9JFy3XRRN4OAilSeX.jpg",
-      "backdrop_path": "/r08LxMJCbf1SiJIWeyH9aJmdqwC.jpg",
+      "backdrop_path": "/subj7knTn4DeS6KS7qI66EQKe9i.jpg",
       "release_date": "2026-07-29",
-      "vote_average": 8.432,
-      "vote_count": 7487,
-      "popularity": 217.2887,
+      "vote_average": 8.43,
+      "vote_count": 7504,
+      "popularity": 209.0899,
       "original_language": "en",
       "genre_ids": [
         878,
@@ -1041,9 +1041,9 @@
       "poster_path": "/5ffVOGY3x3Sn3jovzvycJeizpks.jpg",
       "backdrop_path": "/aqFZcr2dxSZ2UwWSo1WC6C0rwDf.jpg",
       "release_date": "2026-11-18",
-      "vote_average": 7.638,
-      "vote_count": 654,
-      "popularity": 191.4983,
+      "vote_average": 7.619,
+      "vote_count": 666,
+      "popularity": 181.2225,
       "original_language": "en",
       "genre_ids": [
         878,
@@ -1064,9 +1064,9 @@
       "poster_path": "/kfc4w3OX8QsFm8f9MPUdmGheNl3.jpg",
       "backdrop_path": "/uCWVDfnITA1vemQ3WlPAafg4F5n.jpg",
       "release_date": "2026-11-05",
-      "vote_average": 7.744,
-      "vote_count": 39,
-      "popularity": 168.1956,
+      "vote_average": 7.575,
+      "vote_count": 40,
+      "popularity": 162.8662,
       "original_language": "ta",
       "genre_ids": [
         35,
@@ -1089,9 +1089,9 @@
       "poster_path": "/s5nq2q5tB9N0nUYsZE9LR1BuQw6.jpg",
       "backdrop_path": "/7SGz2lSS2JC2vIsoyfjX9ubYntD.jpg",
       "release_date": "2026-12-02",
-      "vote_average": 6.483,
-      "vote_count": 293,
-      "popularity": 163.6186,
+      "vote_average": 6.5,
+      "vote_count": 306,
+      "popularity": 138.9458,
       "original_language": "en",
       "genre_ids": [
         10751,
@@ -1107,56 +1107,16 @@
       ]
     },
     {
-      "id": 1255833,
-      "title": "Whalefall",
-      "original_title": "Whalefall",
-      "overview": "Following the death of his father, Jay Gardiner goes diving off the central Coast of California in search of his remains, but is swallowed by a massive sperm whale. While trapped inside its belly with only one hour of oxygen left, Jay comes to realize that the hard-earned lessons his father imparted may be the key to his escape.",
-      "poster_path": "/vjTYUTgh9nO88i6HZ4YPRhiFL05.jpg",
-      "backdrop_path": "/uCA9Uz9Iq7PxCc21S5cRrjyEn2x.jpg",
-      "release_date": "2026-10-14",
-      "vote_average": 7.202,
-      "vote_count": 444,
-      "popularity": 101.9636,
-      "original_language": "en",
-      "genre_ids": [
-        53
-      ],
-      "genres": [
-        "Thriller"
-      ]
-    },
-    {
-      "id": 1153576,
-      "title": "Street Fighter",
-      "original_title": "Street Fighter",
-      "overview": "In 1993, estranged Street Fighters Ryu and Ken Masters are thrown back into combat when the mysterious Chun-Li recruits them for the next World Warrior Tournament: a brutal clash of fists, fate, and fury. But behind this battle royale lies a deadly conspiracy that forces them to face off against each other and the demons of their past. And if they don't, it's GAME OVER!",
-      "poster_path": "/dJPT2Uf12X6aFg8i5N67NTpIZ9t.jpg",
-      "backdrop_path": "/4ZQoQ5OeTHI2gsKMwRhb6UStG6y.jpg",
-      "release_date": "2026-10-13",
-      "vote_average": 6.5,
-      "vote_count": 622,
-      "popularity": 104.7562,
-      "original_language": "en",
-      "genre_ids": [
-        28,
-        14
-      ],
-      "genres": [
-        "Action",
-        "Fantasy"
-      ]
-    },
-    {
       "id": 1170608,
       "title": "Dune: Part Three",
       "original_title": "Dune: Part Three",
       "overview": "Nearly two decades after he seized control of the Imperium, Paul Atreides is now a ruthless Emperor, and must face the consequences of his reign as old allies return, terrifying new threats emerge, and betrayal lurks in every shadow. Haunted by visions of Imperial collapse and the reappearance of his long-lost love, Paul is drawn into a sweeping conspiracy, with Chani at the heart of its unfolding mystery. As enemies close in, Paul must confront the true cost of power and the fate of those he loves the most.",
-      "poster_path": "/f1VpJjOuOhN6pHLL3axX58zFSFB.jpg",
+      "poster_path": "/4JUv2TCQ8nOE5joqLvmBc4KTv9.jpg",
       "backdrop_path": "/Ab0xvjvnZIbqKUItfX08jf1qH17.jpg",
       "release_date": "2026-12-15",
-      "vote_average": 4.143,
-      "vote_count": 7,
-      "popularity": 116.9149,
+      "vote_average": 5.45,
+      "vote_count": 20,
+      "popularity": 143.5688,
       "original_language": "en",
       "genre_ids": [
         878,
@@ -1168,6 +1128,29 @@
       ]
     },
     {
+      "id": 1437511,
+      "title": "How to Rob a Bank",
+      "original_title": "How to Rob a Bank",
+      "overview": "A crew of social media-savvy bank robbers broadcasts their daring heists, unaware that their growing viral fame has put them in the crosshairs of a veteran FBI agent and a brilliant software engineer. Despite the unlikely duo closing in, the crime ring pushes past their limits, putting everything on the line for their most ambitious heist yet.",
+      "poster_path": "/ifYDZkr2qkHFz87TNVvlxajOxl5.jpg",
+      "backdrop_path": "/u8pxIGImNTfTFscsBuAxru7HMSF.jpg",
+      "release_date": "2026-11-10",
+      "vote_average": 6.405,
+      "vote_count": 147,
+      "popularity": 122.206,
+      "original_language": "en",
+      "genre_ids": [
+        28,
+        80,
+        53
+      ],
+      "genres": [
+        "Action",
+        "Crime",
+        "Thriller"
+      ]
+    },
+    {
       "id": 771,
       "title": "Home Alone",
       "original_title": "Home Alone",
@@ -1175,9 +1158,9 @@
       "poster_path": "/onTSipZ8R3bliBdKfPtsDuHTdlL.jpg",
       "backdrop_path": "/ih2xVgeMS8R5WUetYE8Mr9hVTlB.jpg",
       "release_date": "1990-11-16",
-      "vote_average": 7.5,
-      "vote_count": 13262,
-      "popularity": 108.0867,
+      "vote_average": 7.477,
+      "vote_count": 13272,
+      "popularity": 107.6941,
       "original_language": "en",
       "genre_ids": [
         35,
@@ -1196,9 +1179,9 @@
       "poster_path": "/snFM00mpNAfUzUtkdEW0uDEvXA0.jpg",
       "backdrop_path": "/sl5NJ1vtyhP9Vr88bB4blULsJYp.jpg",
       "release_date": "2026-10-22",
-      "vote_average": 8.332,
-      "vote_count": 386,
-      "popularity": 106.7207,
+      "vote_average": 8.3,
+      "vote_count": 394,
+      "popularity": 110.4836,
       "original_language": "en",
       "genre_ids": [
         16,
@@ -1212,23 +1195,23 @@
       ]
     },
     {
-      "id": 1741617,
-      "title": "Hansel & Gretel's Halloween",
-      "original_title": "Hansel & Gretel's Halloween",
-      "overview": "On Halloween night, six teens enter a candy-coated labyrinth from the tale of Hansel and Gretel, where a deadly Witch turns temptation into traps-and resisting the sweetest lure is their only way out.",
-      "poster_path": "/taNnBPN5FrJqYxsiJIqAL0KhqZ.jpg",
-      "backdrop_path": "/mX6cdV5VOddthRJGmpengU9Wsjo.jpg",
-      "release_date": "2026-08-01",
+      "id": 1153576,
+      "title": "Street Fighter",
+      "original_title": "Street Fighter",
+      "overview": "In 1993, estranged Street Fighters Ryu and Ken Masters are thrown back into combat when the mysterious Chun-Li recruits them for the next World Warrior Tournament: a brutal clash of fists, fate, and fury. But behind this battle royale lies a deadly conspiracy that forces them to face off against each other and the demons of their past. And if they don't, it's GAME OVER!",
+      "poster_path": "/dJPT2Uf12X6aFg8i5N67NTpIZ9t.jpg",
+      "backdrop_path": "/4ZQoQ5OeTHI2gsKMwRhb6UStG6y.jpg",
+      "release_date": "2026-10-13",
       "vote_average": 6.5,
-      "vote_count": 11,
-      "popularity": 94.8921,
+      "vote_count": 629,
+      "popularity": 93.7896,
       "original_language": "en",
       "genre_ids": [
-        27,
+        28,
         14
       ],
       "genres": [
-        "Horror",
+        "Action",
         "Fantasy"
       ]
     },
@@ -1237,12 +1220,12 @@
       "title": "You Can See Everything",
       "original_title": "You Can See Everything",
       "overview": "Thirty-four days before she's sent to prison, notorious Silicon Valley founder Elizabeth Holmes invites a skeptical film crew to document her every move. What begins as an intimate portrait of an enigmatic felon becomes a mind-bending three-year journey into the abyss.",
-      "poster_path": "/1CfIdJEAm3m1bgZ0jgjmZRxiCi5.jpg",
+      "poster_path": "/mVh3qkw2NUFxWWyF0G1hg2Wh0K5.jpg",
       "backdrop_path": "/fnIcdPVaO4JAzfLhv8OVEqFK6a7.jpg",
       "release_date": "2026-10-16",
-      "vote_average": 8.3,
-      "vote_count": 475,
-      "popularity": 91.0473,
+      "vote_average": 8.316,
+      "vote_count": 485,
+      "popularity": 87.5855,
       "original_language": "en",
       "genre_ids": [
         99
@@ -1252,16 +1235,35 @@
       ]
     },
     {
+      "id": 1255833,
+      "title": "Whalefall",
+      "original_title": "Whalefall",
+      "overview": "Following the death of his father, Jay Gardiner goes diving off the central Coast of California in search of his remains, but is swallowed by a massive sperm whale. While trapped inside its belly with only one hour of oxygen left, Jay comes to realize that the hard-earned lessons his father imparted may be the key to his escape.",
+      "poster_path": "/vjTYUTgh9nO88i6HZ4YPRhiFL05.jpg",
+      "backdrop_path": "/uCA9Uz9Iq7PxCc21S5cRrjyEn2x.jpg",
+      "release_date": "2026-10-14",
+      "vote_average": 7.21,
+      "vote_count": 454,
+      "popularity": 87.2434,
+      "original_language": "en",
+      "genre_ids": [
+        53
+      ],
+      "genres": [
+        "Thriller"
+      ]
+    },
+    {
       "id": 1379537,
       "title": "The Gallerist",
       "original_title": "The Gallerist",
       "overview": "Desperate to save her career, an opportunistic gallerist passes off a corpse as art at Art Basel Miami, drawing the attention of influencers and police.",
       "poster_path": "/i6UlG5u8BTsbsSnjFvcoqy68gDH.jpg",
-      "backdrop_path": "/rUxGujreICpOSF00TxqVbTNoSEA.jpg",
+      "backdrop_path": "/wGhCtIvzi9GSV6v2WymX7GQfxuT.jpg",
       "release_date": "2026-12-04",
-      "vote_average": 6.1,
-      "vote_count": 85,
-      "popularity": 84.0762,
+      "vote_average": 6.14,
+      "vote_count": 89,
+      "popularity": 74.552,
       "original_language": "en",
       "genre_ids": [
         35,
@@ -1273,26 +1275,45 @@
       ]
     },
     {
-      "id": 1437511,
-      "title": "How to Rob a Bank",
-      "original_title": "How to Rob a Bank",
-      "overview": "A crew of social media-savvy bank robbers broadcasts their daring heists, unaware that their growing viral fame has put them in the crosshairs of a veteran FBI agent and a brilliant software engineer. Despite the unlikely duo closing in, the crime ring pushes past their limits, putting everything on the line for their most ambitious heist yet.",
-      "poster_path": "/ifYDZkr2qkHFz87TNVvlxajOxl5.jpg",
-      "backdrop_path": "/u8pxIGImNTfTFscsBuAxru7HMSF.jpg",
-      "release_date": "2026-11-10",
-      "vote_average": 6.348,
-      "vote_count": 128,
-      "popularity": 122.9274,
+      "id": 693134,
+      "title": "Dune: Part Two",
+      "original_title": "Dune: Part Two",
+      "overview": "Follow the mythic journey of Paul Atreides as he unites with Chani and the Fremen while on a path of revenge against the conspirators who destroyed his family. Facing a choice between the love of his life and the fate of the known universe, Paul endeavors to prevent a terrible future only he can foresee.",
+      "poster_path": "/6izwz7rsy95ARzTR3poZ8H6c5pp.jpg",
+      "backdrop_path": "/eZ239CUp1d6OryZEBPnO2n87gMG.jpg",
+      "release_date": "2024-02-27",
+      "vote_average": 8.145,
+      "vote_count": 9220,
+      "popularity": 82.7078,
       "original_language": "en",
       "genre_ids": [
-        28,
-        80,
-        53
+        878,
+        12
       ],
       "genres": [
-        "Action",
-        "Crime",
-        "Thriller"
+        "Science Fiction",
+        "Adventure"
+      ]
+    },
+    {
+      "id": 1741617,
+      "title": "Hansel & Gretel's Halloween",
+      "original_title": "Hansel & Gretel's Halloween",
+      "overview": "On Halloween night, six teens enter a candy-coated labyrinth from the tale of Hansel and Gretel, where a deadly Witch turns temptation into traps-and resisting the sweetest lure is their only way out.",
+      "poster_path": "/taNnBPN5FrJqYxsiJIqAL0KhqZ.jpg",
+      "backdrop_path": "/mX6cdV5VOddthRJGmpengU9Wsjo.jpg",
+      "release_date": "2026-08-01",
+      "vote_average": 6.458,
+      "vote_count": 12,
+      "popularity": 81.8628,
+      "original_language": "en",
+      "genre_ids": [
+        27,
+        14
+      ],
+      "genres": [
+        "Horror",
+        "Fantasy"
       ]
     },
     {
@@ -1305,7 +1326,7 @@
       "release_date": "2026-11-26",
       "vote_average": 0,
       "vote_count": 0,
-      "popularity": 82.243,
+      "popularity": 80.2589,
       "original_language": "th",
       "genre_ids": [
         28,
@@ -1319,162 +1340,143 @@
         "Crime",
         "Comedy"
       ]
-    },
-    {
-      "id": 693134,
-      "title": "Dune: Part Two",
-      "original_title": "Dune: Part Two",
-      "overview": "Follow the mythic journey of Paul Atreides as he unites with Chani and the Fremen while on a path of revenge against the conspirators who destroyed his family. Facing a choice between the love of his life and the fate of the known universe, Paul endeavors to prevent a terrible future only he can foresee.",
-      "poster_path": "/6izwz7rsy95ARzTR3poZ8H6c5pp.jpg",
-      "backdrop_path": "/eZ239CUp1d6OryZEBPnO2n87gMG.jpg",
-      "release_date": "2024-02-27",
-      "vote_average": 8.1,
-      "vote_count": 9208,
-      "popularity": 82.2914,
-      "original_language": "en",
-      "genre_ids": [
-        878,
-        12
-      ],
-      "genres": [
-        "Science Fiction",
-        "Adventure"
-      ]
     }
   ],
   "hero": {
     "hollywood": {
-      "id": 1765072,
-      "title": "You Can See Everything",
-      "original_title": "You Can See Everything",
-      "overview": "Thirty-four days before she's sent to prison, notorious Silicon Valley founder Elizabeth Holmes invites a skeptical film crew to document her every move. What begins as an intimate portrait of an enigmatic felon becomes a mind-bending three-year journey into the abyss.",
-      "poster_path": "/1CfIdJEAm3m1bgZ0jgjmZRxiCi5.jpg",
-      "backdrop_path": "/fnIcdPVaO4JAzfLhv8OVEqFK6a7.jpg",
-      "release_date": "2026-10-16",
-      "vote_average": 8.3,
-      "vote_count": 475,
-      "popularity": 91.0473,
+      "id": 1400940,
+      "title": "Clayface",
+      "original_title": "Clayface",
+      "overview": "Matt Hagen's meteoric rise from Gotham street kid to Hollywood leading man is tragically cut short when a local crime boss's actions leave him horribly disfigured. Abandoned by his team and with nothing left, Matt seeks out a cutting edge treatment that miraculously returns him to his former self… but also unexpectedly affects his grip on reality, spiraling him down a destructive path of all-consuming revenge.",
+      "poster_path": "/9l1NuFjel2j89hiuiJbsxfblqjy.jpg",
+      "backdrop_path": "/egKlexikp6Gty2xgd7TacPnS3oF.jpg",
+      "release_date": "2026-10-23",
+      "vote_average": 7.71,
+      "vote_count": 918,
+      "popularity": 233.1029,
       "original_language": "en",
       "genre_ids": [
-        99
+        27,
+        53,
+        878
       ],
       "genres": [
-        "Documentary"
+        "Horror",
+        "Thriller",
+        "Science Fiction"
       ]
     },
     "bollywood": {
-      "id": 10757,
-      "title": "Kabhi Khushi Kabhie Gham",
-      "original_title": "कभी ख़ुशी कभी ग़म",
-      "overview": "Years after his father disowns his adopted brother for marrying a woman of lower social standing, a young man goes on a mission to reunite his family.",
-      "poster_path": "/eJrD94E1msYEa0DygvkvdEKpChm.jpg",
-      "backdrop_path": "/9u2sNT5m7I9vrR4y6HI1MulXRJ2.jpg",
-      "release_date": "2001-12-14",
-      "vote_average": 7.671,
-      "vote_count": 656,
-      "popularity": 5.5082,
+      "id": 297222,
+      "title": "PK",
+      "original_title": "पीके",
+      "overview": "A stranger in the city asks questions no one has asked before. Known only by his initials, the man's innocent questions and childlike curiosity take him on a journey of love, laughter and letting go.",
+      "poster_path": "/z2x2Y4tncefsIU7h82gmUM5vnBJ.jpg",
+      "backdrop_path": "/gxfvtq5eYiClS2X7hxAAPBNrbWA.jpg",
+      "release_date": "2014-12-19",
+      "vote_average": 7.693,
+      "vote_count": 1258,
+      "popularity": 5.5058,
       "original_language": "hi",
       "genre_ids": [
         35,
-        18
+        18,
+        878
       ],
       "genres": [
         "Comedy",
-        "Drama"
+        "Drama",
+        "Science Fiction"
       ]
     },
     "kollywood": {
-      "id": 1402181,
-      "title": "Scene",
-      "original_title": "சீன்",
-      "overview": "Inbaraj, a police officer, is forced to come back from retirement when a new case resembles one he closed years ago. This time, he must solve it with a chaotic and troublesome team. As they struggle to work together and deal with the twists and turns of the case, the investigation takes them on a chaotic and unpredictable ride.",
-      "poster_path": "/kfc4w3OX8QsFm8f9MPUdmGheNl3.jpg",
-      "backdrop_path": "/uCWVDfnITA1vemQ3WlPAafg4F5n.jpg",
-      "release_date": "2026-11-06",
-      "vote_average": 7.744,
-      "vote_count": 39,
-      "popularity": 168.1956,
+      "id": 921711,
+      "title": "Tamil Rockers",
+      "original_title": "தமிழ் ராக்கர்ஸ்",
+      "overview": "4 Major characters running for the Money facing more challenges by forgetting the fact that it's not the decision of money to reach human.",
+      "poster_path": "/hOoMQIANxXhRUPkrtSYHYuZaFSm.jpg",
+      "backdrop_path": "/zBzH8K8T9TGzle7bJHCkxssKkhB.jpg",
+      "release_date": "2021-12-31",
+      "vote_average": 4.2,
+      "vote_count": 5,
+      "popularity": 5.4122,
       "original_language": "ta",
       "genre_ids": [
         35,
-        10749,
-        80,
-        28
+        53
       ],
       "genres": [
         "Comedy",
-        "Romance",
-        "Crime",
-        "Action"
+        "Thriller"
       ]
     },
     "tollywood": {
-      "id": 579974,
-      "title": "RRR",
-      "original_title": "రౌద్రం రణం రుధిరం",
-      "overview": "A fictional history of two legendary revolutionaries' journey away from home before they began fighting for their country in the 1920s.",
-      "poster_path": "/wE0I6efAW4cDDmZQWtwZMOW44EJ.jpg",
-      "backdrop_path": "/i0Y0wP8H6SRgjr6QmuwbtQbS24D.jpg",
-      "release_date": "2022-03-25",
-      "vote_average": 7.723,
-      "vote_count": 1781,
-      "popularity": 14.7724,
+      "id": 1441228,
+      "title": "Irumudi",
+      "original_title": "ఇరుముడి",
+      "overview": "An alcoholic with a violent past—living peacefully with his daughter beside a waterfall—decides to take Ayyappa Deeksha (a 41-day spiritual vow and period of intense austerity) at her request.",
+      "poster_path": "/dVFtTKMWW1aq7aWq30wjwOP6W3J.jpg",
+      "backdrop_path": "/baKI5pKd7TdjRAg216JOxnMMxiJ.jpg",
+      "release_date": "2026-08-21",
+      "vote_average": 6.485,
+      "vote_count": 33,
+      "popularity": 4.2562,
       "original_language": "te",
       "genre_ids": [
+        18,
         28,
-        36,
-        18
+        53
       ],
       "genres": [
+        "Drama",
         "Action",
-        "History",
-        "Drama"
+        "Thriller"
       ]
     },
     "mollywood": {
-      "id": 1504729,
-      "title": "Athimanoharam",
-      "original_title": "അതിമനോഹരം",
-      "overview": "Sub-Inspector T. S. Lovelajan and his family navigate the grueling psychological toll of law enforcement as demanding professional duties directly clash with domestic life.",
-      "poster_path": "/nvgL660aVxPlVUioeQtHOxP1082.jpg",
-      "backdrop_path": "/hHFmQ1M5tGJRjICZEXAB0KOB7eT.jpg",
-      "release_date": "2026-12-24",
+      "id": 1522435,
+      "title": "Merri Boys",
+      "original_title": "മെറി ബോയ്സ്",
+      "overview": "Set around a close-knit group of young friends, the story explores modern relationships, emotional uncertainty, and the blurred lines between companionship and romance",
+      "poster_path": "/6vMGXwPu7nMTv5uoLmY1wzzBtOi.jpg",
+      "backdrop_path": "/2HZXkMyvJgSxPBg8OmxoN5WEJ4o.jpg",
+      "release_date": "",
       "vote_average": 0,
       "vote_count": 0,
-      "popularity": 2.8868,
+      "popularity": 2.8825,
       "original_language": "ml",
       "genre_ids": [
         35,
         18,
-        10751
+        10749
       ],
       "genres": [
         "Comedy",
         "Drama",
-        "Family"
+        "Romance"
       ]
     },
     "kdrama": {
-      "id": 338803,
-      "title": "The Treacherous",
-      "original_title": "간신",
-      "overview": "The story of Joseon's tyrant king Yeonsan who exploits the populace for his own carnal pleasures, his seemingly loyal retainer who controls him and all court dealings, and a woman who seeks vengeance.",
-      "poster_path": "/1YpS9sXZ8bRrmPwULftGbfwImnR.jpg",
-      "backdrop_path": "/qFq2Ixo3XApoTp1H7JCTgLfGwVk.jpg",
-      "release_date": "2015-05-21",
-      "vote_average": 6.042,
-      "vote_count": 95,
-      "popularity": 10.6169,
+      "id": 491584,
+      "title": "Burning",
+      "original_title": "버닝",
+      "overview": "Deliveryman Jong-su is out on a job when he runs into Hae-mi, a girl who once lived in his neighborhood. She asks if he'd mind looking after her cat while she's away on a trip to Africa. On her return, she introduces to Jong-su an enigmatic young man named Ben, who she met during her trip. One day Ben tells Jong-su about his most unusual hobby.",
+      "poster_path": "/kXiF80o74fE9gf3Utf9moAI7ar0.jpg",
+      "backdrop_path": "/qQEt2FqF8McryFBNX30dyDJKiEK.jpg",
+      "release_date": "2018-05-17",
+      "vote_average": 7.38,
+      "vote_count": 1965,
+      "popularity": 9.0313,
       "original_language": "ko",
       "genre_ids": [
+        9648,
         18,
-        36,
-        80
+        53
       ],
       "genres": [
+        "Mystery",
         "Drama",
-        "History",
-        "Crime"
+        "Thriller"
       ]
     }
   }
